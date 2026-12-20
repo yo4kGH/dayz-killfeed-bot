@@ -29,8 +29,6 @@ It works on any DayZ PlayStation or Xbox server hosted on Nitrado, on any map it
 
 ## What Pro adds, £11.99 a month
 
-<img src="images/trader.webp" width="46%" align="right" alt="The KILL FEED 101 trader shop on a phone, next to a real trader order card in Discord">
-
 - All 50+ feeds and unlimited game servers in one Discord
 - Hit feed and sniper kills over 300 m
 - Kill streaks, multi-kills and revenge kills
@@ -39,11 +37,11 @@ It works on any DayZ PlayStation or Xbox server hosted on Nitrado, on any map it
 - Economy, trader shop, casino, factions and bounties
 - The web dashboard, world wipes and scheduled tasks
 
+<img src="images/trader-shop.webp" width="100%" alt="The KILL FEED 101 trader shop: over 850 items plus vehicle rentals, bought with coins earned from kills, shown on a phone next to a real trader order card">
+
 **There is no trial, on purpose.** Free has no clock on it, so your feeds never switch off. When you sign in we add you to the KILL FEED 101 Discord, where the Pro feeds run live on real servers, so you can see what Pro buys before you spend anything.
 
 **[See Pro](https://dayzfeeds101.com/checkout.html?utm_source=github&utm_medium=readme&utm_campaign=pro)**
-
-<br clear="right">
 
 ## Set up in four steps
 

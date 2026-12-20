@@ -31,7 +31,7 @@ const since = new Date(kept[0].t);
 const span = (now - since) / 864e5 >= KEEP_DAYS - 1 ? '30-day uptime' : `uptime since ${since.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })}`;
 const label = { up: 'Online', partial: 'Online, some servers catching up', down: 'Offline' }[state];
 const when = now.toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'UTC', hour12: false });
-const line = `<!--status-->**Bot status:** ${label} · ${span} ${pct}% · checked ${when} UTC<!--/status-->`;
+const line = `<!--status--><b>Bot status:</b> ${label} · ${span} ${pct}% · checked ${when} UTC<!--/status-->`;
 
 const readme = readFileSync('README.md', 'utf8');
 const next = readme.replace(/<!--status-->[\s\S]*?<!--\/status-->/, line);

@@ -4,7 +4,7 @@ Every kill and death on your Nitrado DayZ server, posted to Discord as a card. A
 
 **[Add to Discord, free](https://dayzfeeds101.com/start.html?utm_source=github&utm_medium=readme&utm_campaign=hero)** · [Setup guide](https://dayzfeeds101.com/readme.html?utm_source=github&utm_medium=readme) · [Free commands](docs/commands.md) · [What's new](CHANGELOG.md) · [Support Discord](https://discord.gg/xEBntxrR5t)
 
-<!--status-->**Bot status:** Online · uptime since 20 Dec 100% · checked 20 Dec, 20:33 UTC<!--/status-->
+<!--status-->**Bot status:** Online · uptime since 20 Dec 100% · checked 20 Dec, 20:34 UTC<!--/status-->
 
 <img src="images/hero.webp" width="100%" alt="A real KILL FEED 101 kill card in Discord: DMR at 152 metres, right leg, 173 damage, with the weapon picture. Free plan, £0, no card">
 

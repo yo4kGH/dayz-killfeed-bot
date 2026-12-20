@@ -1,6 +1,6 @@
 # KILL FEED 101 free commands
 
-Every command on the free plan. Pro adds **59 more commands** and the web dashboard for £11.99 a month. This list is rebuilt from the bot itself whenever a command changes, so it always matches what you see in Discord.
+Every command on the free plan of KILL FEED 101, the DayZ console killfeed bot for PS5, PS4 and Xbox servers on Nitrado. Pro adds **59 more commands** and the web dashboard for £11.99 a month. This list is rebuilt from the bot itself whenever a command changes, so it always matches what you see in Discord.
 
 ## For players
 

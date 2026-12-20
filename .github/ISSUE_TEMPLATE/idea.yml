@@ -1,0 +1,11 @@
+name: Feature idea
+description: Something you want the bot to do
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do
+      description: What you want, and what it would let you or your players do.
+    validations:
+      required: true

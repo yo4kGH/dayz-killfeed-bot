@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help setting up
+    url: https://discord.gg/xEBntxrR5t
+    about: Ask in the KILL FEED 101 Discord. You will get an answer faster there.
+  - name: Setup guide
+    url: https://dayzfeeds101.com/readme.html?utm_source=github&utm_medium=issues
+    about: What the bot does, how to set it up and what to do if nothing posts.

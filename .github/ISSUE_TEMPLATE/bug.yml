@@ -1,0 +1,26 @@
+name: Something is not working
+description: A feed, command or page doing the wrong thing
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead. Never paste your Nitrado token or any password.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which feed, command or page
+      placeholder: /stats, kill feed, the Feeds page...
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [PlayStation, Xbox]
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Plan
+      options: [Free, Pro]

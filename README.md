@@ -1,5 +1,12 @@
 # KILL FEED 101: free DayZ kill feed bot for PS5, PS4 and Xbox
 
+<p>
+<a href="https://dayzfeeds101.com/start.html?utm_source=github&utm_medium=readme&utm_campaign=badge"><img alt="Free plan: £0, no card" src="https://img.shields.io/badge/free%20plan-%C2%A30%2C%20no%20card-2ea44f?style=flat-square"></a>
+<img alt="Console: PS5, PS4 and Xbox" src="https://img.shields.io/badge/console-PS5%20%C2%B7%20PS4%20%C2%B7%20Xbox-24292f?style=flat-square">
+<img alt="Servers on Nitrado" src="https://img.shields.io/badge/servers-Nitrado-24292f?style=flat-square">
+<a href="https://discord.gg/xEBntxrR5t"><img alt="Discord bot" src="https://img.shields.io/badge/Discord-bot-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
+</p>
+
 Every kill and death on your Nitrado DayZ server, posted to Discord as a card. A leaderboard that updates itself, a live online list and server controls come with it. **Free for one server. No card, no end date.**
 
 **[Add to Discord, free](https://dayzfeeds101.com/start.html?utm_source=github&utm_medium=readme&utm_campaign=hero)** · [Setup guide](https://dayzfeeds101.com/readme.html?utm_source=github&utm_medium=readme) · [Free commands](docs/commands.md) · [What's new](CHANGELOG.md) · [Support Discord](https://discord.gg/xEBntxrR5t)
@@ -27,7 +34,7 @@ It works on any DayZ PlayStation or Xbox server hosted on Nitrado, on any map it
 - All 50+ feeds and unlimited game servers in one Discord
 - Hit feed and sniper kills over 300 m
 - Kill streaks, multi-kills and revenge kills
-- Hourly kill, death and population heatmaps
+- Daily kill and death heatmaps and a live population map
 - Build tracking and raid alerts
 - Economy, trader shop, casino, factions and bounties
 - The web dashboard, world wipes and scheduled tasks
@@ -57,6 +64,8 @@ The bot has 81 slash commands. 22 work on the free plan and Pro adds the other 5
 
 ## Questions
 
+**What is a DayZ killfeed?** A killfeed posts every kill on your DayZ server into your Discord, so your players can see who killed who, with what and from how far. KILL FEED 101 does it for console servers on PS5, PS4 and Xbox, and adds a death feed, a leaderboard and an online list for free.
+
 **Is it really free?** Yes. The free plan costs £0, asks for no payment details and has no end date. It covers one DayZ console server.
 
 **Does it work on PS5, PS4 and Xbox?** Yes, on any DayZ console server hosted on Nitrado.
@@ -68,5 +77,7 @@ The bot has 81 slash commands. 22 work on the free plan and Pro adds the other 5
 ## Help and ideas
 
 Ask in the [KILL FEED 101 Discord](https://discord.gg/xEBntxrR5t). Found a bug or want a feature? [Open an issue](../../issues/new/choose) or post it in the Discord.
+
+Running KILL FEED 101 on your server? Give this page a star so other DayZ server owners can find it.
 
 [dayzfeeds101.com](https://dayzfeeds101.com/?utm_source=github&utm_medium=readme&utm_campaign=footer) · Built by YO4K MODZ

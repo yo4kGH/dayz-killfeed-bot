@@ -8,7 +8,7 @@ New things you can do, newest first. **(Pro)** means it needs Pro on that Discor
 
 - Link every gamertag you play on, each with its own coins and stats, and pick your main with `/link main`
 - Link in seconds with **Link instantly** if your Xbox or PlayStation account is connected to Discord
-- A DM telling you who killed you and with what
+- A DM telling you who killed you and with what, unless your server turns it off
 - **(Pro)** Casino: slots, roulette, blackjack, crash, coin flip and dice
 - **(Pro)** Daily, weekly and chained quests
 - **(Pro)** Bounties with a clock, and a Hunt Board of wanted players
